@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CVision AI - Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>CVision <span>AI</span></h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#upload">Analyzer</a>
+            <a href="#team">Team</a>
+            <a href="#history">History</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Optimize Your Resume for
+            <span>Better Opportunities</span>
+        </h1>
+
+        <p>Analyze your resume, discover important skills
+           and improve your ATS compatibility.</p>
+
+        <a href="#upload" class="btn">Get Started →</a>
+    </section>
+
+    <!-- Analyzer Section -->
+    <section id="upload">
+        <h2>Resume & Job Description Analysis</h2>
+        <p>Upload your resume and enter your target job description.</p>
+
+        <div class="upload-box">
+            <h3>1. Upload Your Resume</h3>
+
+            <input type="file" id="resume"
+                   accept=".pdf,.docx">
+
+            <h3>2. Target Job Description</h3>
+
+            <textarea id="jobDescription"
+                placeholder="Paste your job description here..."
+                rows="6"></textarea>
+
+            <br><br>
+
+            <button class="btn" onclick="uploadResume()">
+                Analyze Resume
+            </button>
+
+            <p id="message"></p>
+        </div>
+    </section>
+    <!-- Analysis Results Section -->
+     <section id="results" class="results-section">
+    <h2>Resume Analysis Results</h2>
+    <p class="result-note">Your personalized analysis report</p>
+
+    <div class="score-card">
+        <h3>ATS Compatibility Score</h3>
+        <div class="score" id="atsScore">0%</div>
+        <p id="scoreMessage"></p>
+    </div>
+
+    <div class="result-grid">
+        <div class="result-card">
+            <h3>Matched Skills</h3>
+            <p id="matchedSkills">-</p>
+        </div>
+
+        <div class="result-card">
+            <h3>Missing Skills</h3>
+            <p id="missingSkills">-</p>
+        </div>
+    </div>
+
+    <div class="result-card">
+        <h3>Resume Section Analysis</h3>
+        <p>Education: <span id="educationStatus">-</span></p>
+        <p>Experience: <span id="experienceStatus">-</span></p>
+        <p>Projects: <span id="projectsStatus">-</span></p>
+        <p>Certifications: <span id="certificationsStatus">-</span></p>
+    </div>
+
+    <div class="suggestion-card">
+        <h3>Improvement Suggestions</h3>
+        <ul id="suggestions"></ul>
+    </div>
+
+    <div class="download-report">
+        <button onclick="downloadReport()" id="downloadReport">
+        Download Analysis Report
+    </button>
+    </div>
+</section>
+
+
+    <!-- Features -->
+    <section id="features">
+        <h2>Project Features</h2>
+
+        <div class="features">
+            <div class="card">
+                <h3>ATS Compatibility</h3>
+                <p>Check resume compatibility with job requirements.</p>
+            </div>
+
+            <div class="card">
+                <h3>Skill Detection</h3>
+                <p>Identify important skills from your resume.</p>
+            </div>
+
+            <div class="card">
+                <h3>Improvement Tips</h3>
+                <p>Get suggestions to improve your resume.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+     <section id="history" class="history-section">
+    <h2>Resume Analysis History</h2>
+    <p>Your previous resume analysis records</p>
+
+    <div id="historyContainer">
+        Loading history...
+    </div>
+    </section>
+
+
+    <!-- Team -->
+    <!-- <section id="team">
+        <h2>Our Project Team</h2>
+
+        <div class="features">
+            <div class="card">Tanishq Dixit</div>
+            <div class="card">Nikunj Sharma</div>
+            <div class="card">Rishabh Pratap Singh Sikarwar</div>
+            <div class="card">Sumit Sihote</div>
+        </div>
+    </section> -->
+
+    <footer>
+        
+        <p>© 2026 CVision AI</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
