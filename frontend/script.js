@@ -42,7 +42,7 @@ async function uploadResume() {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/analyze",
+            "https://cvision-ai-backend-eb14.onrender.com/api/analyze",
             {
                 method: "POST",
                 body: formData
@@ -179,7 +179,7 @@ async function loadHistory() {
     const container = document.getElementById("historyContainer");
 
     try {
-        const response = await fetch("http://localhost:5000/api/history");
+        const response = await fetch("https://cvision-ai-backend-eb14.onrender.com/api/history");
         const data = await response.json();
 
         if (!data.success || data.history.length === 0) {
